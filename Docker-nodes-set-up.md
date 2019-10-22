@@ -341,15 +341,15 @@ networks:
 
 Lancer : 
 
-$ docker-compose up -d
-Creating roscore ... done
-Creating talker   ... done
-Creating listener ... done
+`$ docker-compose up -d`
+`Creating roscore ... done`
+`Creating talker   ... done`
+`Creating listener ... done`
 
 Afficher les logs:
 
-Docker-compose logs
+`Docker-compose logs`
 
 Ou avec le nom du service dont on veut les logs: 
 
-docker-compose logs listener
+`docker-compose logs listener`

@@ -27,25 +27,33 @@ COPY ros_entrypoint.sh /      (Attention différent du tuto initial !!!)
 
 **Fichier ros_entrypoint.sh :**
 
-`#!/bin/bash`
+ `#!/bin/bash`
 
-`set -e`
+ `set -e`
 
-`# setup ros environment`
-`source "/opt/ros/$ROS_DISTRO/setup.bash"`
+ `# setup ros environment`
 
-`# setup workspace if it exists`
-`if [ -n "$WORKSPACE_NAME" ]; then `
-    `if [ ! -e "/root/$WORKSPACE_NAME/devel/setup.sh" ]; then`
-        `previousDirectory=$(pwd)`
-        `cd /root/$WORKSPACE_NAME`
-        `catkin_make`
-        `cd $previousDirectory`
-    `fi`
-    `source "/root/$WORKSPACE_NAME/devel/setup.sh"`
-`fi`
+ `source "/opt/ros/$ROS_DISTRO/setup.bash"`
 
-`exec "$@"`
+ `# setup workspace if it exists`
+
+ `if [ -n "$WORKSPACE_NAME" ]; then `
+
+     `if [ ! -e "/root/$WORKSPACE_NAME/devel/setup.sh" ]; then`
+
+         `previousDirectory=$(pwd)`
+
+         `cd /root/$WORKSPACE_NAME`
+
+         `catkin_make`
+
+         `cd $previousDirectory`
+
+     `fi`
+     `source "/root/$WORKSPACE_NAME/devel/setup.sh"`
+ `fi`
+
+ `exec "$@"`
 
 
 **Build du docker**
@@ -53,32 +61,33 @@ COPY ros_entrypoint.sh /      (Attention différent du tuto initial !!!)
 Se placer dans le dossier
 “MAJ + clic droit”, “Ouvrir la fenêtre PowerShell ici”
 Taper :
-_docker build --tag ros:mykinetic ._
+
+`docker build --tag ros:mykinetic .`
 
 
-_Sending build context to Docker daemon    469kB_
-_Step 1/2 : FROM ros:kinetic_
-_kinetic: Pulling from library/ros_
-_d3938036b19c: Pull complete_
-_a9b30c108bda: Pull complete_
-_67de21feec18: Pull complete_
-_817da545be2b: Pull complete_
-_d967c497ce23: Pull complete_
-_069aa2123770: Pull complete_
-_2e3034c1bf7f: Pull complete_
-_a8a977fd1bfb: Pull complete_
-_97f33493d5be: Pull complete_
-_e39d37c0ad49: Pull complete_
-_7a1b27f0640b: Pull complete_
-_97a49ac9bdcd: Pull complete_
-_dc6b4c7fd4e4: Pull complete_
-_Digest: sha256:392442dd953baeef86c747753060d1efa34e9a651ebe3ad0f2bc259aded90e9e_
-_Status: Downloaded newer image for ros:kinetic_
- _---> 4b2e99aadf55_
-_Step 2/2 : COPY ./ros_entrypoint.sh /_
- _---> 0cbcdc6508bf_
-_Successfully built 0cbcdc6508bf_
-_Successfully tagged ros:mykinetic_
+* `Sending build context to Docker daemon    469kB`
+* `Step 1/2 : FROM ros:kinetic`
+* `kinetic: Pulling from library/ros`
+* `d3938036b19c: Pull complete`
+* `a9b30c108bda: Pull complete`
+* `67de21feec18: Pull complete`
+* `817da545be2b: Pull complete`
+* `d967c497ce23: Pull complete`
+* `069aa2123770: Pull complete`
+* `2e3034c1bf7f: Pull complete`
+* `a8a977fd1bfb: Pull complete`
+* `97f33493d5be: Pull complete`
+* `e39d37c0ad49: Pull complete`
+* `7a1b27f0640b: Pull complete`
+* `97a49ac9bdcd: Pull complete`
+* `dc6b4c7fd4e4: Pull complete`
+* `Digest: sha256:392442dd953baeef86c747753060d1efa34e9a651ebe3ad0f2bc259aded90e9e`
+* `Status: Downloaded newer image for ros:kinetic`
+* `---> 4b2e99aadf55`
+* `Step 2/2 : COPY ./ros_entrypoint.sh /`
+* `---> 0cbcdc6508bf`
+* `Successfully built 0cbcdc6508bf`
+* `Successfully tagged ros:mykinetic`
 
 J’obtiens le warning:
 SECURITY WARNING: You are building a Docker image from Windows against a non-Windows Docker host. All files and directories added to build context will have '-rwxr-xr-x' permissions. It is recommended to double check and reset permissions for sensitive files and directories.

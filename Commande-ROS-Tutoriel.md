@@ -2,13 +2,13 @@ Voici la liste des commandes à effectuer dans l'ordre pour accéder aux command
 
 1. lancer machine virtuelle
 
-2. roscore
+2. `roscore`
 
 3. ouvrir nouveau terminal
 
-4. ssh pi@10.40.22.15
+4. `ssh pi@10.40.22.15`
 
-5. bin/bringup-robot.sh
+5. `bin/bringup-robot.sh`
 
 6. ouvrir nv terminal
 

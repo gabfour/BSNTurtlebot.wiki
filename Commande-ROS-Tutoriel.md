@@ -12,9 +12,9 @@ Voici la liste des commandes à effectuer dans l'ordre pour accéder aux command
 
 6. ouvrir nv terminal
 
-7. ssh pi@10.40.22.15 
+7. `ssh pi@10.40.22.15 `
 
-8. bin/bringup-camera.sh
+8. `bin/bringup-camera.sh`
 
 9. ouvrir nv terminal
 

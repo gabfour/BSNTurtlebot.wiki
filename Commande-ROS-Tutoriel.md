@@ -6,13 +6,13 @@ Voici la liste des commandes à effectuer dans l'ordre pour accéder aux command
 
 2. Ouvrir un terminal et lancer roscore: `roscore`
 
-3. ouvrir nouveau terminal
+3. ouvrir un nouveau terminal et se connecter au robot
 
 4. `ssh pi@10.40.22.15`
 
 5. `bin/bringup-robot.sh`
 
-6. ouvrir nv terminal
+6. ouvrir un nouveau terminal et se connecter au robot:
 
 7. `ssh pi@10.40.22.15 `
 

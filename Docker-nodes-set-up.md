@@ -264,7 +264,7 @@ _[INFO] [1519060949.049760]: hello world 1519060949.05_
 
 
 
-_docker run --rm -it -e WORKSPACE_NAME=workspace -e ROS_MASTER_URI=http://roscore:11311 --net ros --name listener -v C:/dev$(pwd)/workspace:/root/workspace -w /root/workspace ros:mykinetic rosrun beginner_tutorials listener.pydocker run --rm -it -e WORKSPACE_NAME=workspace -e ROS_MASTER_URI=http://roscore:11311 --net ros --name listener -v C:/dev$(pwd)/workspace:/root/workspace -w /root/workspace ros:mykinetic rosrun beginner_tutorials listener.py_
+_docker run --rm -it -e WORKSPACE_NAME=workspace -e ROS_MASTER_URI=http://roscore:11311 --net ros --name listener -v C:/dev$(pwd)/workspace:/root/workspace -w /root/workspace ros:mykinetic rosrun beginner_tutorials listener.pydocker run --rm -it -e WORKSPACE_NAME=workspace -e ROS_MASTER_URI=http://roscore:11311 --net ros --name listener -v C:/dev/workspace:/root/workspace -w /root/workspace ros:mykinetic rosrun beginner_tutorials listener.py_
 _[INFO] [1519060974.951692]: /listener_1_1519060974752I heard hello world 1519060974.95_
 _[INFO] [1519060975.051022]: /listener_1_1519060974752I heard hello world 1519060975.05_
 _[INFO] [1519060975.149728]: /listener_1_1519060974752I heard hello world 1519060975.15_

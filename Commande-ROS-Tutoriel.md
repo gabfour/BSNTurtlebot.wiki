@@ -4,7 +4,7 @@ Voici la liste des commandes à effectuer dans l'ordre pour accéder aux command
 
 1. lancer machine virtuelle
 
-2. `roscore`
+2. Ouvrir un terminal et lancer roscore: `roscore`
 
 3. ouvrir nouveau terminal
 

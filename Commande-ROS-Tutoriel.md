@@ -1,5 +1,7 @@
 Voici la liste des commandes à effectuer dans l'ordre pour accéder aux commandes du TurtleBot 3 avec ROS
 
+0. Allumer le Meerkat. Attendre qu'il se connecte au wifi (peut prendre plus d'une minute)
+
 1. lancer machine virtuelle
 
 2. `roscore`

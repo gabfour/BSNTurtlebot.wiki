@@ -1,14 +1,14 @@
 Voici la liste des commandes à effectuer dans l'ordre pour accéder aux commandes du TurtleBot 3 avec ROS
 
-1. lancer VM
+1. lancer machine virtuelle
 
 2. roscore
 
-3. ouvrir nv terminal
+3. ouvrir nouveau terminal
 
 4. ssh pi@10.40.22.15
 
-5. bin/bringup-robot
+5. bin/bringup-robot.sh
 
 6. ouvrir nv terminal
 

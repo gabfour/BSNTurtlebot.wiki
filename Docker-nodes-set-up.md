@@ -22,24 +22,24 @@ FROM ros:kinetic
 COPY ros_entrypoint.sh /      (Attention différent du tuto initial !!!)
 
 **Fichier ros_entrypoint.sh :**
-__#!/bin/bash__
-__set -e__
+_#!/bin/bash_
+_set -e_
 
-__# setup ros environment__
-__source "/opt/ros/$ROS_DISTRO/setup.bash"__
+_# setup ros environment_
+_source "/opt/ros/$ROS_DISTRO/setup.bash"_
 
-__# setup workspace if it exists__
-__if [ -n "$WORKSPACE_NAME" ]; then __
-    __if [ ! -e "/root/$WORKSPACE_NAME/devel/setup.sh" ]; then__
-        __previousDirectory=$(pwd)__
-        __cd /root/$WORKSPACE_NAME__
-        __catkin_make__
-        __cd $previousDirectory__
-    __fi__
-    __source "/root/$WORKSPACE_NAME/devel/setup.sh"__
-__fi__
+_# setup workspace if it exists_
+_if [ -n "$WORKSPACE_NAME" ]; then _
+    _if [ ! -e "/root/$WORKSPACE_NAME/devel/setup.sh" ]; then_
+        _previousDirectory=$(pwd)_
+        _cd /root/$WORKSPACE_NAME_
+        _catkin_make_
+        _cd $previousDirectory_
+    _fi_
+    _source "/root/$WORKSPACE_NAME/devel/setup.sh"_
+_fi_
 
-__exec "$@"__
+_exec "$@"_
 
 
 **Build du docker**

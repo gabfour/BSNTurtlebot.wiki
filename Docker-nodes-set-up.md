@@ -1,6 +1,6 @@
  Largement inspiré de https://mbaron.developpez.com/tutoriels/ros/environnement-developpement-ros-docker/ qui détaille l’installation sur Linux. Je vous invite à le lire en parallèle pour comprendre ce que vous faîtes.
 
-**Installation de Docker Desktop**
+**Installation de Docker Desktop**\n
 Installation simple, aucune config particulière de mémoire, (ne pas utiliser de conteneur windows)
 
 Installation de la dernière version depuis:****

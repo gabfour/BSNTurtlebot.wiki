@@ -20,10 +20,10 @@ Voici la liste des commandes à effectuer dans l'ordre pour accéder aux command
 
 9. ouvrir nv terminal
 
-10. bin/bringup 
+10. `bin/bringup` 
 
 11. ouvrir nv terminal
 
-12. rviz 
+12. `rviz` 
 
-13. rqt
+13. `rqt`

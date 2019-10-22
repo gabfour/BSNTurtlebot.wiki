@@ -1,48 +1,57 @@
  Largement inspiré de https://mbaron.developpez.com/tutoriels/ros/environnement-developpement-ros-docker/ qui détaille l’installation sur Linux. Je vous invite à le lire en parallèle pour comprendre ce que vous faîtes.
 
-**Installation de Docker Desktop**\n
+**Installation de Docker Desktop**
+
 Installation simple, aucune config particulière de mémoire, (ne pas utiliser de conteneur windows)
 
-Installation de la dernière version depuis:****
-https://docs.docker.com/v17.12/docker-for-windows/install/#download-docker-for-windows  ****
+Installation de la dernière version depuis:
+https://docs.docker.com/v17.12/docker-for-windows/install/#download-docker-for-windows
 "Get Docker for Windows (Stable)”
+
 Mais comme mon windows n’est pas à jour, j’ai installé la version 2.0.0.3 depuis:
 https://docs.docker.com/docker-for-windows/release-notes/
 
 
 **Dossier dev**
+
 Créer un dossier de travail, par exemple “C:/dev”
 
 Créer les deux fichiers suivants.
 Attention !!!  Ces 2 fichiers doivent être en format Unix au niveau des retours à la ligne (EOL). Sur notepad++ : “Édition”, “Convertir les sauts de ligne”, “Convertir au format Unix”
 
 **Fichier DockerFile :**
+
 FROM ros:kinetic
 
 COPY ros_entrypoint.sh /      (Attention différent du tuto initial !!!)
 
 **Fichier ros_entrypoint.sh :**
-_#!/bin/bash_
-_set -e_
 
-_# setup ros environment_
-_source "/opt/ros/$ROS_DISTRO/setup.bash"_
+#!/bin/bash
 
-_# setup workspace if it exists_
-_if [ -n "$WORKSPACE_NAME" ]; then _
-    _if [ ! -e "/root/$WORKSPACE_NAME/devel/setup.sh" ]; then_
-        _previousDirectory=$(pwd)_
-        _cd /root/$WORKSPACE_NAME_
-        _catkin_make_
-        _cd $previousDirectory_
-    _fi_
-    _source "/root/$WORKSPACE_NAME/devel/setup.sh"_
-_fi_
+set -e
 
-_exec "$@"_
+# setup ros environment
+
+source "/opt/ros/$ROS_DISTRO/setup.bash"
+
+# setup workspace if it exists
+
+if [ -n "$WORKSPACE_NAME" ]; then 
+    if [ ! -e "/root/$WORKSPACE_NAME/devel/setup.sh" ]; then
+        previousDirectory=$(pwd)
+        cd /root/$WORKSPACE_NAME
+        catkin_make
+        cd $previousDirectory
+    fi
+    source "/root/$WORKSPACE_NAME/devel/setup.sh"
+fi
+
+exec "$@"
 
 
 **Build du docker**
+
 Se placer dans le dossier
 “MAJ + clic droit”, “Ouvrir la fenêtre PowerShell ici”
 Taper :

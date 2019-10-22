@@ -341,8 +341,8 @@ networks:
 
 Lancer : 
 
-`$ docker-compose up -d`
-`Creating roscore ... done`
+`$ docker-compose up -d
+Creating roscore ... done`
 `Creating talker   ... done`
 `Creating listener ... done`
 

@@ -14,7 +14,7 @@ Voici la liste des commandes à effectuer dans l'ordre pour accéder aux command
  4.1 lancer la commande `bin/bringup-robot.sh`
 
 5. ouvrir un nouveau terminal
- 5.1 lancer la commande `ssh pi@10.40.22.15 `
+ 5.1 lancer la commande `ssh pi@10.40.22.15 ` 
  5.2 lancer la commande `bin/bringup-camera.sh`
 
 6. ouvrir un nouveau terminal

@@ -11,7 +11,7 @@ Voici la liste des commandes à effectuer dans l'ordre pour accéder aux command
 - lancer la commande : `ssh pi@[voir adresse IP]`
 Il s'agit d'une connexion sécurisée au turtlebot.
 pi représente le nom de login du turtlebot.
-10.40.22.15 représente son adresse IP.
+[voir adresse IP] représente son adresse IP.
 
 4. ouvrir un nouveau terminal 
 - lancer la commande : `bin/bringup-robot.sh`

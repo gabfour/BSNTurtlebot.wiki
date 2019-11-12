@@ -8,7 +8,7 @@ Voici la liste des commandes à effectuer dans l'ordre pour accéder aux command
 - lancer roscore avec la commande : `roscore`
 
 3. ouvrir un nouveau terminal 
-- lancer la commande : `ssh pi@10.40.22.15`
+- lancer la commande : `ssh pi@[voir adresse IP]`
 Il s'agit d'une connexion sécurisée au turtlebot.
 pi représente le nom de login du turtlebot.
 10.40.22.15 représente son adresse IP.
@@ -17,7 +17,7 @@ pi représente le nom de login du turtlebot.
 - lancer la commande : `bin/bringup-robot.sh`
 
 5. ouvrir un nouveau terminal
-- lancer la commande : `ssh pi@10.40.22.15 ` 
+- lancer la commande : `ssh pi@[voir adresse IP] ` 
 - lancer la commande : `bin/bringup-camera.sh`
 
 6. ouvrir un nouveau terminal

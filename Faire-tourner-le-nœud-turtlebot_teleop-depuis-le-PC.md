@@ -5,26 +5,31 @@ Cas d’un poste avec Windows comme système d’exploitation (SE)
 3 – Lancer et configurer Putty
 
 Category :
-	Session
-•	IP address (saisir l’adresse IP du Meerkat)
-•	Port 22 par défaut
-•	Connection type (cocher SSH)
-•	Close window on exit (cocher Never)
-	Connection
-•	SSH (dérouler SSH, puis cliquer sur X11)
--	X11 forwarding (cocher Enable X11 forwarding)
-	Session
-•	Saved Sessions
--	Sélectionner « Default Settings » puis cliquer sur « Save » pour sauvegarder la configuration
+
+     Session
+           IP address (saisir l’adresse IP du Meerkat)
+           Port 22 par défaut
+           Connection type (cocher SSH)
+           Close window on exit (cocher Never)
+
+     Connection
+          SSH (dérouler SSH, puis cliquer sur X11)
+               X11 forwarding (cocher Enable X11 forwarding)
+
+    Session
+       Saved Sessions
+          Sélectionner « Default Settings » puis cliquer sur « Save » pour sauvegarder la configuration
 
 4 – Cliquer sur Open (deux fenêtres vont s’ouvrir)
-	Putty Security Alert (cliquer sur « Non »)
-	Un Terminal nommé : Adresse IP du Meerkat – Putty
--	Saisir le login ou Nom d’utilisateur du Meerkat 
--	Saisir le password ou mot de passe du Meerkat 
+
+    Putty Security Alert (cliquer sur « Non »)
+    Un Terminal nommé : Adresse IP du Meerkat – Putty
+          Saisir le login ou Nom d’utilisateur du Meerkat 
+          Saisir le password ou mot de passe du Meerkat 
 
 5 – Terminal du Meerkat accessible 
-	Se connecter en SSH à la machine virtuelle (VM) du Meerkat
-•	ssh login_VM@IP_VM
 
-Puis suivre la procédure du document contrôle clavier du turtlebot3
+    Se connecter en SSH à la machine virtuelle (VM) du Meerkat
+         ssh login_VM@IP_VM
+
+         Puis suivre la procédure du document contrôle clavier du turtlebot3

@@ -1,7 +1,9 @@
 Cas d’un poste avec Windows comme système d’exploitation (SE)
 
 1 – Télécharger le logiciel Putty (selon le type du SE : 32 bits ou 64 bits)
+
 2 – Installer Putty
+
 3 – Lancer et configurer Putty
 
 Category :

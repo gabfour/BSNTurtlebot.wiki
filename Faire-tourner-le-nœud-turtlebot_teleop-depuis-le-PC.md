@@ -2,16 +2,16 @@ Cas d’un poste avec Windows comme système d’exploitation (SE)
 
 0 - Il faut avoir fait la procédure de démarrage de ROS et du turtlebot au préalable
 
-1 – Télécharger le logiciel Putty (selon le type du SE : 32 bits ou 64 bits)
-
-2 – Installer Putty
-
 S'assurer que le service de connexion à distance est activé: 
 
 Commande "Windows + R" saisir `services.msc`.
 rechercher "Service Bureau à distance".
 Vérifier que son "Etat" est "En cours".
 sinon double cliquer pour le démarrer.
+
+1 – Télécharger le logiciel Putty (selon le type du SE : 32 bits ou 64 bits)
+
+2 – Installer Putty
 
 3 – Lancer et configurer Putty
 

@@ -6,6 +6,13 @@ Cas d’un poste avec Windows comme système d’exploitation (SE)
 
 2 – Installer Putty
 
+S'assurer que le service de connexion à distance est activé: 
+
+Commande "Windows + R" saisir `services.msc`
+rechercher "Service Bureau à distance"
+Vérifier que son "Etat" est "En cours"
+sinon double cliquer pour le démarrer
+
 3 – Lancer et configurer Putty
 
 Category :

@@ -46,3 +46,5 @@ Category :
 6 - Executer la commande :
 
 `roslaunch ~/catkin_ws/src/turtlebot3/turtlebot3_teleop/launch/teleop_de_heidi.launch`
+
+(procédure ici https://github.com/gabfour/BSNTurtlebot/wiki/CONTR%C3%94LE-CLAVIER-du-TurtleBot3

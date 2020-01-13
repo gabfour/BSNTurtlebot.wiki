@@ -14,4 +14,4 @@ fichier 2 :
 fichier lancement : ~/catkin_ws/src/turtlebot3/turtlebot3_teleop/launch/teleop_de_heidi.launch
 
 - commande :
-roslaunch `launch/teleop_de_heidi.launch`
+`roslaunch launch/teleop_de_heidi.launch`

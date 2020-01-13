@@ -9,7 +9,7 @@ Cas d’un poste avec Windows comme système d’exploitation (SE)
 Category :
 
      Session
-           IP address (saisir l’adresse IP du Meerkat)
+           IP address (saisir l’adresse IP du Meerkat (machine physique))
            Port 22 par défaut
            Connection type (cocher SSH)
            Close window on exit (cocher Never)
@@ -26,12 +26,12 @@ Category :
 
     Putty Security Alert (cliquer sur « Non »)
     Un Terminal nommé : Adresse IP du Meerkat – Putty
-          Saisir le login ou Nom d’utilisateur du Meerkat 
+          Saisir le login ou Nom d’utilisateur du Meerkat `turtlebot`
           Saisir le password ou mot de passe du Meerkat 
 
 5 – Terminal du Meerkat accessible 
 
     Se connecter en SSH à la machine virtuelle (VM) du Meerkat
-         ssh login_VM@IP_VM
+         ssh turtlebotuser@IP_VM 
 
          Puis suivre la procédure du document contrôle clavier du turtlebot3

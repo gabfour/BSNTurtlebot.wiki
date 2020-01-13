@@ -47,5 +47,5 @@ Category :
 
 `roslaunch ~/catkin_ws/src/turtlebot3/turtlebot3_teleop/launch/teleop_de_heidi.launch`
 
-(procédure ici [Controle clavier du Turtlebot](https://github.com/gabfour/BSNTurtlebot/wiki/CONTR%C3%94LE-CLAVIER-du-TurtleBot3))
+(Procédure ici [Controle clavier du Turtlebot](https://github.com/gabfour/BSNTurtlebot/wiki/CONTR%C3%94LE-CLAVIER-du-TurtleBot3))
 

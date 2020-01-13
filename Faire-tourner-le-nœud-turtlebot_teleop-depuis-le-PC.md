@@ -34,4 +34,6 @@ Category :
     Se connecter en SSH à la machine virtuelle (VM) du Meerkat
          ssh turtlebotuser@IP_VM 
 
-         Puis suivre la procédure du document contrôle clavier du turtlebot3
+6 - Executer la commande :
+
+`roslaunch ~/catkin_ws/src/turtlebot3/turtlebot3_teleop/launch/teleop_de_heidi.launch`
